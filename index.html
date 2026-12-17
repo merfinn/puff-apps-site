@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Puff family apps</title>
-<meta name="claude:search" content="A showcase of thirteen cozy plush-themed apps on the App Store for iPhone, iPad, Apple TV, Apple Watch, Messages and Apple Vision Pro. Visitors browse app cards with icons, screenshots, highlights and App Store links, and filter by device. Pastel, toy-shop style portfolio page, like an app studio catalogue.">
+<meta name="claude:search" content="A showcase of fourteen cozy plush-themed apps on the App Store for iPhone, iPad, Apple TV, Apple Watch, Messages and Apple Vision Pro. Visitors browse app cards with icons, screenshots, highlights and App Store links, and filter by device. Pastel, toy-shop style portfolio page, like an app studio catalogue.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -29,10 +29,10 @@ h1{font-size:clamp(38px,6vw,60px);font-weight:700}
 .stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px}
 .stats b{display:block;font:700 34px/1 Fredoka,sans-serif;color:var(--lilac)}
 .stats span{font-size:14px;color:var(--soft)}
-.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);padding:clamp(14px,2vw,24px);background:var(--card);border-radius:32px;box-shadow:0 18px 0 -6px var(--line)}
+.shelf{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);padding:clamp(14px,2vw,24px);background:var(--card);border-radius:32px;box-shadow:0 18px 0 -6px var(--line)}
 .shelf a{display:block;border-radius:24%;overflow:hidden;box-shadow:0 6px 14px rgb(120 60 110/.18);transition:transform .2s}
 .shelf a:hover{transform:translateY(-4px) rotate(-3deg)}
-.shelf a:nth-child(1){grid-column:span 2;grid-row:span 2}
+.shelf a:nth-child(1),.shelf a:nth-child(8){grid-column:span 2;grid-row:span 2}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
 nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px)}
 nav button{flex:none;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Nunito,sans-serif;cursor:pointer}
@@ -75,7 +75,7 @@ footer p{color:var(--soft);margin:0 auto 20px;max-width:36em}
    <a class="btn" href="https://apps.apple.com/us/developer/merve-kavaklioglu/id6838075803">See all on the App Store</a>
    <p class="note">Available outside the EU for now. The EU release is coming soon.</p>
    <div class="stats">
-    <div><b>13</b><span>apps live</span></div>
+    <div><b>14</b><span>apps live</span></div>
     <div><b>5</b><span>Apple platforms</span></div>
     <div><b>11</b><span>plush friends</span></div>
    </div>
@@ -101,19 +101,20 @@ const groups=[
  {id:'every',t:'Everyday helpers',d:'Calm tools that keep everything on your own device.'}
 ];
 const apps=[
- {id:6824496518,g:'kids',n:'Puffy Closet',t:'Dress up ten fluffy puffs in a pastel playroom.',p:'$3.99',dv:['iPhone','iPad','Apple TV','Apple Watch'],h:['Outfits, hats, glasses and themed closets to explore','Snap photos and put on a fashion show','Sew it!, Block Tower, Scarf Loom, Shadow Theater and more mini games']},
- {id:6841447258,g:'kids',n:'Puffy Garage',t:'Build a dream car, paint every part and pick a fluffy driver.',p:'Free',dv:['iPhone','iPad','Apple Watch'],h:['Ten cars, from fire truck to ice cream van','Paint each part or use your own crayon drawing as paint','Race, then give your muddy car a Bubble Wash']},
+ {id:6824496518,g:'kids',n:'Puffy Closet',t:'Dress up ten fluffy puffs in a pastel playroom.',p:'$3.99',dv:['iPhone','iPad','Apple TV','Apple Watch'],h:['Outfits, hats, glasses and themed closets to explore','New: meet Yağmur and her jigsaw puzzles, and Snowy the snowman','Snap photos, put on a fashion show, and play Sew it!, Block Tower, Scarf Loom and Shadow Theater']},
+ {id:6841447258,g:'kids',n:'Puffy Garage',t:'Build a dream car, paint every part and pick a fluffy driver.',p:'Free',dv:['iPhone','iPad','Apple TV','Apple Watch'],h:['Ten cars, from fire truck to ice cream van','Paint each part or use your own crayon drawing as paint','Race, then give your muddy car a Bubble Wash']},
  {id:6844710423,g:'kids',n:'Puff Snow',t:'Teach your Puff to snowboard, one move at a time.',p:'$3.99',dv:['iPhone','iPad','Apple TV','Apple Watch'],h:['Step-by-step trick lessons, from standing up to a 360 spin','Dress up in the cozy Snow Lodge','Five snowy mountains and 15 summit stars']},
  {id:6843662984,g:'kids',n:'Puff Peek',t:'Who is hiding behind the curtain? A picture-clue guessing game.',p:'$3.99',dv:['iPhone','iPad','Apple TV','Apple Watch'],h:['Ask picture clues, watch the wrong puffs fall asleep','Two players on one device, or invite friends with Game Center','Learn step by step with Teddy']},
- {id:6840620395,g:'kids',n:'Puff Rails',t:'Build cozy train tracks on a patchwork quilt.',p:'$3.99',dv:['iPhone','iPad','Apple TV','Apple Watch'],h:['Rebuild little model tracks with loops, hills and towers','Build anything in My Track and save it','A small new Daily Track, with no streaks to lose']},
+ {id:6840620395,g:'kids',n:'Puff Rails',t:'Build cozy train tracks on a patchwork quilt.',p:'$3.99',dv:['iPhone','iPad','Apple TV','Apple Watch'],h:['Rebuild little model tracks with loops, hills and towers','Turn the model any way you like while you copy it','Build anything in My Track and save it','A small new Daily Track, with no streaks to lose']},
  {id:6839568095,g:'kids',n:'Puff Patch: Picnic Friends',t:'Find treats for Hamham\'s picnic friends on three islands.',p:'Free',dv:['iPhone','iPad'],h:['Apple Tree, Bubble Reef and Dream Soup islands','Each friend shows a picture of their wish','Piano songs, a pantry and sea finds to collect']},
+ {id:6845807777,g:'kids',n:'Puff Peek for Messages',t:'Hide a puff, send a message, guess your friend\'s puff.',p:'Free',dv:['Messages'],h:['Take turns right inside your conversation','Yes-or-no questions with picture cards','Boards with 6 or 12 puffs']},
  {id:6845781227,g:'kids',n:'Puff Stickers',t:'Say it with a Puff in Messages.',p:'Free',dv:['Messages'],h:['60 stickers, 42 of them animated','Good morning, thank you, love you and good night','Christmas, New Year and birthday wishes']},
  {id:6770136231,g:'vision',n:'PuffPatch',t:'Your room becomes a garden and an underwater reef.',p:'$2.99',dv:['Vision Pro'],h:['Look and pinch to pick apples, tulips and jellyfish','Two islands, twelve worlds, with Hamham as your guide','Calm mode with no timer']},
  {id:6787667464,g:'vision',n:'Puff Patch Lite',t:'A free taste of PuffPatch.',p:'Free',dv:['Vision Pro'],h:['Tulip Field and Christmas Tree levels','A Daily Pick to come back to','Stars, crowns and best times']},
  {id:6828174666,g:'vision',n:'Puffy Closet Spatial',t:'Step into Puffy\'s room and dress your puff in 3D.',p:'$4.99',dv:['Vision Pro'],h:['A real 3D closet you can open','Pick a puff from the bookshelf to hop onto the rug','Crowns, goggles, dresses and skates, all in 3D']},
  {id:6834944096,g:'vision',n:'Puffy Garage Spatial',t:'A glowing toy garage on your table.',p:'$4.99',dv:['Vision Pro'],h:['Ten cute cars on a turntable in front of you','Bubble Wash: rinse, foam, scrub and dry','A snowy Winter Garage with a friendly snowman']},
  {id:6832741382,g:'every',n:'Pandy: Voice Diary',t:'Talk for a minute, Pandy writes your diary page.',p:'Free to try',dv:['iPhone','iPad','Apple Watch'],h:['An evening ritual: talk, check, close the day','Pandy remembers your plans and asks how they went','No streaks to lose']},
- {id:6825372857,g:'every',n:'Talk Summary',t:'Record a conversation, get a cozy little summary.',p:'Free to try',dv:['iPhone','iPad','Apple Watch'],h:['Summary, key points and action items','Tells speakers apart, about 100 languages','Everything stays on your iPhone']}
+ {id:6825372857,g:'every',n:'Talk Summary',t:'Record a conversation, get a cozy little summary from Bunbun.',p:'Free to try',dv:['iPhone','iPad','Apple Watch'],h:['Summary, key points and action items','Tells speakers apart, about 100 languages','Everything stays on your iPhone']}
 ];
 const F=['All','iPhone','iPad','Apple TV','Apple Watch','Vision Pro','Messages'];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
